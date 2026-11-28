@@ -1,104 +1,188 @@
 
-<h1 align="center">👩‍💻 Data Analytics | Data Science | Machine Learning</h1>
+<div align="center">
 
-<h3 align="center">Transformando datos en decisiones estratégicas</h3>
+# INSIGHT ATELIER
 
-<p align="center">
-  <b>Bienvenido a mi espacio de análisis, tecnología e inteligencia de datos.</b>
+### DATA ANALYTICS · DATA SCIENCE · MACHINE LEARNING
+
+**Transforming data into strategic decisions**
+
+<br>
+
+<a href="https://insight-atelier-gallery.lovable.app/">
+  PORTFOLIO
+</a>
+&nbsp; | &nbsp;
+<a href="https://github.com/alelopez9411-ux">
+  GITHUB
+</a>
+
+<br><br>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:171329,45:35245B,75:174C43,100:111827&height=5&section=header" width="100%"/>
+
+</div>
+
+## PROFILE
+
+I develop data-driven solutions that transform complex information into actionable business intelligence.
+
+My work combines analytical thinking, statistical methods, business intelligence, cloud technologies and predictive modeling.
+
+My professional direction integrates three complementary disciplines:
+
+| DISCIPLINE | FOCUS |
+|---|---|
+| Data Analytics | Business intelligence, reporting and insights |
+| Data Science | Statistical analysis, experimentation and prediction |
+| Machine Learning | Predictive models and intelligent solutions |
+
+---
+
+## TECHNOLOGY ECOSYSTEM
+
+### BUSINESS INTELLIGENCE & DIGITAL ANALYTICS
+
+<p>
+<img src="https://img.shields.io/badge/Power_BI-18181B?style=for-the-badge&logo=powerbi&logoColor=FACC15"/>
+<img src="https://img.shields.io/badge/Tableau-18181B?style=for-the-badge&logo=tableau&logoColor=60A5FA"/>
+<img src="https://img.shields.io/badge/Google_Analytics_4-18181B?style=for-the-badge&logo=googleanalytics&logoColor=F59E0B"/>
+<img src="https://img.shields.io/badge/Looker_Studio-18181B?style=for-the-badge&logo=looker&logoColor=86EFAC"/>
+</p>
+
+### CLOUD & DATA ENGINEERING
+
+<p>
+<img src="https://img.shields.io/badge/Google_Cloud-18181B?style=for-the-badge&logo=googlecloud&logoColor=60A5FA"/>
+<img src="https://img.shields.io/badge/BigQuery-18181B?style=for-the-badge&logo=googlebigquery&logoColor=60A5FA"/>
+<img src="https://img.shields.io/badge/SQL-18181B?style=for-the-badge&logo=postgresql&logoColor=A78BFA"/>
+<img src="https://img.shields.io/badge/n8n-18181B?style=for-the-badge&logo=n8n&logoColor=EA580C"/>
+</p>
+
+### DATA SCIENCE & MACHINE LEARNING
+
+<p>
+<img src="https://img.shields.io/badge/Python-18181B?style=for-the-badge&logo=python&logoColor=FACC15"/>
+<img src="https://img.shields.io/badge/Pandas-18181B?style=for-the-badge&logo=pandas&logoColor=A78BFA"/>
+<img src="https://img.shields.io/badge/NumPy-18181B?style=for-the-badge&logo=numpy&logoColor=60A5FA"/>
+<img src="https://img.shields.io/badge/Scikit--learn-18181B?style=for-the-badge&logo=scikitlearn&logoColor=F59E0B"/>
+</p>
+
+### DEVELOPMENT & PRESENTATION
+
+<p>
+<img src="https://img.shields.io/badge/GitHub-18181B?style=for-the-badge&logo=github&logoColor=FFFFFF"/>
+<img src="https://img.shields.io/badge/Lovable-18181B?style=for-the-badge&logoColor=86EFAC"/>
+<img src="https://img.shields.io/badge/Gamma-18181B?style=for-the-badge&logoColor=A78BFA"/>
 </p>
 
 ---
 
-## 👩‍💻 Sobre mí
+## FEATURED PROJECTS
 
-Soy una profesional enfocada en el análisis de datos, Business Intelligence, Data Science y Machine Learning.
+### 01 — LOGISTICS CONTROL TOWER
 
-Me apasiona transformar datos en información útil mediante análisis estadístico, consultas SQL, visualización y modelos predictivos.
+**Predictive logistics intelligence for e-commerce**
 
-Mi objetivo es desarrollar soluciones analíticas que conecten la tecnología con las necesidades reales de los negocios.
+An analytical solution focused on logistics performance, delivery delays, geographic patterns and customer experience.
 
----
+- Multi-table data integration.
+- SQL analysis with BigQuery.
+- Logistic risk analysis.
+- Predictive classification models.
+- Business intelligence and operational insights.
 
-## 🧰 Stack tecnológico
+**Technologies:** SQL · BigQuery · Python · Machine Learning
 
-### 📊 Business Intelligence & Analytics
-- Power BI
-- Tableau
-- Google Analytics 4 (GA4)
-- Looker Studio
-
-### ☁️ Cloud & Data Engineering
-- Google Cloud Platform
-- BigQuery
-- SQL
-- n8n
-
-### 🤖 Data Science & Machine Learning
-- Python
-- Pandas
-- NumPy
-- Scikit-learn
-- Estadística aplicada
-- Modelos predictivos
-
-### 🎨 Desarrollo y presentación
-- GitHub
-- Lovable
-- Gamma
+<a href="https://github.com/alelopez9411-ux">
+  Explore project repositories
+</a>
 
 ---
 
-## 🚀 Proyectos destacados
+### 02 — MARKETING ANALYTICS & INTELLIGENCE
 
-### 🚚 Torre de Control Logística
-Análisis de operaciones de comercio electrónico, identificación de riesgos logísticos, análisis geográfico y modelos predictivos.
+**Digital acquisition, conversion and customer behavior**
 
-**Tecnologías:** SQL · BigQuery · Python · Machine Learning
+An analytical framework for understanding digital performance, acquisition channels and conversion behavior.
 
-[Ver proyecto en GitHub](https://github.com/alelopez9411-ux)
+- Google Analytics 4.
+- BigQuery and SQL analysis.
+- Funnel and channel attribution.
+- Statistical hypothesis testing.
+- Python and analytical automation.
+- Marketing performance intelligence.
 
-### 📈 Marketing Analytics & Intelligence
-Análisis de adquisición, comportamiento de usuarios, embudos de conversión y rendimiento de canales mediante analítica digital y estadística.
+**Technologies:** GA4 · BigQuery · SQL · Python · Power BI · n8n
 
-**Tecnologías:** Google Analytics 4 · BigQuery · SQL · Python · Power BI
-
-[Ver proyecto en GitHub](https://github.com/alelopez9411-ux/proyecto-marketing-analytics)
-
-### 📊 Business Intelligence & Data Visualization
-Desarrollo de dashboards e informes para convertir datos en indicadores y decisiones de negocio.
-
-**Tecnologías:** Power BI · Tableau · SQL
+<a href="https://github.com/alelopez9411-ux/proyecto-marketing-analytics">
+  Explore Marketing Analytics
+</a>
 
 ---
 
-## 🎯 Áreas de interés
+### 03 — BUSINESS INTELLIGENCE & DATA VISUALIZATION
 
-- Data Analytics
-- Business Intelligence
+**Turning data into actionable insights**
+
+Development of analytical dashboards, business indicators and interactive reporting.
+
+- Data modeling.
+- KPI development.
+- Business reporting.
+- Data visualization.
+
+**Technologies:** Power BI · Tableau · SQL
+
+---
+
+## ANALYTICAL WORKFLOW
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/01_DATA_COLLECTION-241C3D?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/02_DATA_PROCESSING-263B35?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/03_STATISTICAL_ANALYSIS-241C3D?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/04_PREDICTIVE_MODELING-263B35?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/05_BUSINESS_INTELLIGENCE-241C3D?style=for-the-badge"/>
+
+</div>
+
+---
+
+## AREAS OF INTEREST
+
+- Data Analytics & Business Intelligence
 - Data Science
 - Machine Learning Engineering
 - Marketing Analytics
-- Analítica predictiva
+- Predictive Analytics
 - Cloud Data Solutions
+- Statistical Modeling
+- Process Automation
 
 ---
 
-## 🌐 Portafolio y contacto
+## PORTFOLIO & CONTACT
 
-<p align="center">
-  <a href="https://insight-atelier-gallery.lovable.app/">
-    <b>🌐 VISITAR MI PORTAFOLIO — INSIGHT ATELIER</b>
-  </a>
-</p>
+<div align="center">
 
-<p align="center">
-  <a href="https://github.com/alelopez9411-ux">
-    GitHub
-  </a>
-</p>
+### INSIGHT ATELIER
 
----
+**Analytics · Technology · Intelligence · Innovation**
 
-<p align="center">
-  <i>Data · Technology · Intelligence · Innovation</i>
-</p>
+<a href="https://insight-atelier-gallery.lovable.app/">
+  <img src="https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-35245B?style=for-the-badge&logoColor=white"/>
+</a>
+
+<a href="https://github.com/alelopez9411-ux">
+  <img src="https://img.shields.io/badge/EXPLORE_GITHUB-174C43?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br><br>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:111827,50:35245B,100:174C43&height=5&section=footer" width="100%"/>
+
+*Building intelligence through data.*
+
+</div>
