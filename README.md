@@ -49,3 +49,46 @@
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6e40c9,100:0d1117&height=90&section=footer" width="100%" alt=""/>
+
+# 👩‍💻 Data Analyst | Data Science | Machine Learning
+
+Transformo datos en información estratégica para apoyar la toma de decisiones. Desarrollo proyectos de analítica, inteligencia de negocios y modelos predictivos.
+
+## 🛠️ Tecnologías y herramientas
+
+**Data Analytics & BI**
+- Power BI
+- Tableau
+- Google Analytics 4 (GA4)
+- Looker Studio
+
+**Cloud & Data Engineering**
+- Google Cloud Platform
+- BigQuery
+- SQL
+- n8n
+
+**Data Science & Machine Learning**
+- Python
+- Pandas
+- Scikit-learn
+- Estadística aplicada
+- Modelos predictivos
+
+**Presentación y desarrollo**
+- Gamma
+- Lovable
+- GitHub
+
+## 🚀 Proyectos destacados
+
+- 📊 Marketing Analytics: análisis de adquisición, conversión y comportamiento de usuarios.
+- 🚚 Torre de Control Logística: inteligencia logística, análisis predictivo y Machine Learning.
+- 📈 Business Intelligence: análisis de datos y visualización con Power BI y Tableau.
+
+## 🌐 Portafolio
+
+[Insight Atelier](https://insight-atelier-gallery.lovable.app/)
+
+[GitHub](https://github.com/alelopez9411-ux)
+
