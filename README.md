@@ -11,18 +11,20 @@
 
 ---
 
-## 🧰 Stack
+## 🧰 Stack tecnológico
 
-<div align="center">
+### 📊 Business Intelligence & Analytics
+Power BI · Tableau · Google Analytics 4 · Looker Studio
 
-<img src="https://skillicons.dev/icons?i=python,sqlite,git,github,vscode,jupyter&theme=dark" alt="Herramientas"/>
+### ☁️ Cloud & Data Engineering
+Google Cloud Platform · BigQuery · SQL · n8n
 
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge)
+### 🤖 Data Science & Machine Learning
+Python · Pandas · Scikit-learn · Estadística aplicada
 
-</div>
+### 🎨 Desarrollo y presentación
+Gamma · Lovable · GitHub
+
 
 ## 📁 Proyectos destacados
 
