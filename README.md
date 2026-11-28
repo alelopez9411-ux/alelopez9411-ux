@@ -25,6 +25,19 @@ Python · Pandas · Scikit-learn · Estadística aplicada
 ### 🎨 Desarrollo y presentación
 Gamma · Lovable · GitHub
 
+### 📊 Business Intelligence
+Power BI · Tableau · Google Analytics 4 · Looker Studio
+
+### ☁️ Cloud & Data
+Google Cloud · BigQuery · SQL · n8n
+
+### 🤖 Data Science & Machine Learning
+Python · Pandas · Scikit-learn · Estadística
+
+### 🎨 Desarrollo y presentación
+Gamma · Lovable · GitHub
+
+
 
 ## 📁 Proyectos destacados
 
