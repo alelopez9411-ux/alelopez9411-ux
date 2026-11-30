@@ -18,7 +18,9 @@
 Convierto datos en decisiones: análisis en SQL y Python, estadística honesta (asociaciones, no causas; intervalos y correcciones por comparaciones múltiples), modelos predictivos validados y dashboards claros.
 
 ## ▍ Resultados de mis proyectos
+## ▍ Habilidades
 
+<img src="skills.svg" alt="Habilidades y flujo de machine learning" width="100%"/>
 <img src="dashboard.svg" alt="Resultados de proyectos" width="100%"/>
 
 ## ▍ Proyectos
