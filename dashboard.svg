@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" width="1200" height="440" role="img" aria-label="Resultados de proyectos: detección de retrasos, concentración del ingreso y embudo de compra">
+  <defs>
+    <linearGradient id="gGreen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#34D399"/>
+      <stop offset="1" stop-color="#0F8F6B"/>
+    </linearGradient>
+    <linearGradient id="gCyan" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#0E7490"/>
+    </linearGradient>
+    <linearGradient id="gH" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#34D399"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .card { fill:#0B141C; stroke:#17323A; stroke-width:1.5; }
+    .tag  { fill:#34D399; font:12px Consolas,'Courier New',monospace; letter-spacing:3px; }
+    .ttl  { fill:#EAF7F2; font:700 19px 'Segoe UI',Inter,Helvetica,Arial,sans-serif; }
+    .val  { fill:#EAF7F2; font:700 18px 'Segoe UI',Inter,Helvetica,Arial,sans-serif; text-anchor:middle; }
+    .lab  { fill:#9DBBB3; font:14px 'Segoe UI',Inter,Helvetica,Arial,sans-serif; text-anchor:middle; }
+    .row  { fill:#CFE6DF; font:14px 'Segoe UI',Inter,Helvetica,Arial,sans-serif; }
+    .cap  { fill:#7FA39A; font:12.5px 'Segoe UI',Inter,Helvetica,Arial,sans-serif; }
+    .axis { stroke:#1E3A42; stroke-width:1.5; }
+  </style>
+
+  <g font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif">
+
+    <!-- TARJETA 1: torre de control -->
+    <g transform="translate(0,0)">
+      <rect class="card" x="0.75" y="0.75" width="374.5" height="438.5" rx="16"/>
+      <text class="tag" x="24" y="40">TORRE DE CONTROL</text>
+      <text class="ttl" x="24" y="72">Detecta 1 de cada 4 retrasos</text>
+      <line class="axis" x1="40" y1="340" x2="336" y2="340"/>
+      <!-- barra azar: 10% -> 63 px -->
+      <rect x="80" y="340" width="90" height="0" rx="6" fill="#5B7A86">
+        <animate attributeName="height" values="0;63;63;0" keyTimes="0;0.25;0.9;1" dur="10s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="340;277;277;340" keyTimes="0;0.25;0.9;1" dur="10s" repeatCount="indefinite"/>
+      </rect>
+      <!-- barra modelo: 25% -> 158 px -->
+      <rect x="206" y="340" width="90" height="0" rx="6" fill="url(#gGreen)" filter="url(#glow)">
+        <animate attributeName="height" values="0;158;158;0" keyTimes="0;0.35;0.9;1" dur="10s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="340;182;182;340" keyTimes="0;0.35;0.9;1" dur="10s" repeatCount="indefinite"/>
+      </rect>
+      <text class="val" x="125" y="265" opacity="0">10 %<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.25;0.3;0.9;1" dur="10s" repeatCount="indefinite"/></text>
+      <text class="val" x="251" y="170" opacity="0" fill="#34D399">25 %<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.35;0.4;0.9;1" dur="10s" repeatCount="indefinite"/></text>
+      <text class="lab" x="125" y="364">Al azar</text>
+      <text class="lab" x="251" y="364">Con el modelo</text>
+      <text class="cap" x="24" y="398">% de retrasos detectados al revisar el 10 % de pedidos.</text>
+      <text class="cap" x="24" y="418">96.203 pedidos · 11 ventanas mensuales · 2,5× el azar</text>
+    </g>
+
+    <!-- TARJETA 2: marketing RFM -->
+    <g transform="translate(412,0)">
+      <rect class="card" x="0.75" y="0.75" width="374.5" height="438.5" rx="16"/>
+      <text class="tag" x="24" y="40">MARKETING · RFM</text>
+      <text class="ttl" x="24" y="72">1 de 4 clientes = 69 % del ingreso</text>
+      <line class="axis" x1="40" y1="340" x2="336" y2="340"/>
+      <!-- 25/80 -> 59 px ; 69/80 -> 164 px -->
+      <rect x="80" y="340" width="90" height="0" rx="6" fill="#5B7A86">
+        <animate attributeName="height" values="0;59;59;0" keyTimes="0;0.25;0.9;1" dur="10s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="340;281;281;340" keyTimes="0;0.25;0.9;1" dur="10s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="206" y="340" width="90" height="0" rx="6" fill="url(#gCyan)" filter="url(#glow)">
+        <animate attributeName="height" values="0;164;164;0" keyTimes="0;0.35;0.9;1" dur="10s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="340;176;176;340" keyTimes="0;0.35;0.9;1" dur="10s" repeatCount="indefinite"/>
+      </rect>
+      <text class="val" x="125" y="271" opacity="0">25 %<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.25;0.3;0.9;1" dur="10s" repeatCount="indefinite"/></text>
+      <text class="val" x="251" y="164" opacity="0" fill="#22D3EE">69 %<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.35;0.4;0.9;1" dur="10s" repeatCount="indefinite"/></text>
+      <text class="lab" x="125" y="364">% de clientes</text>
+      <text class="lab" x="251" y="364">% del ingreso</text>
+      <text class="cap" x="24" y="398">Segmento «Campeones» entre 5.878 clientes.</text>
+      <text class="cap" x="24" y="418">£17,7 M de ingreso · índice de Gini 0,74</text>
+    </g>
+
+    <!-- TARJETA 3: embudo -->
+    <g transform="translate(824,0)">
+      <rect class="card" x="0.75" y="0.75" width="374.5" height="438.5" rx="16"/>
+      <text class="tag" x="24" y="40">EMBUDO · GA4</text>
+      <text class="ttl" x="24" y="72">Solo el 1,65 % llega a comprar</text>
+
+      <text class="row" x="24" y="124">Inicia sesión · 267.116</text>
+      <rect x="24" y="134" width="0" height="16" rx="8" fill="url(#gH)">
+        <animate attributeName="width" values="0;326;326;0" keyTimes="0;0.2;0.9;1" dur="10s" repeatCount="indefinite"/>
+      </rect>
+
+      <text class="row" x="24" y="190">Ve un producto · 61.252 (22,9 %)</text>
+      <rect x="24" y="200" width="0" height="16" rx="8" fill="url(#gH)">
+        <animate attributeName="width" values="0;0;75;75;0" keyTimes="0;0.1;0.3;0.9;1" dur="10s" repeatCount="indefinite"/>
+      </rect>
+
+      <text class="row" x="24" y="256">Agrega al carrito · 12.545 (4,7 %)</text>
+      <rect x="24" y="266" width="0" height="16" rx="8" fill="url(#gH)">
+        <animate attributeName="width" values="0;0;15;15;0" keyTimes="0;0.2;0.4;0.9;1" dur="10s" repeatCount="indefinite"/>
+      </rect>
+
+      <text class="row" x="24" y="322">Compra · 4.419 (1,65 %)</text>
+      <rect x="24" y="332" width="0" height="16" rx="8" fill="#34D399" filter="url(#glow)">
+        <animate attributeName="width" values="0;0;6;6;0" keyTimes="0;0.3;0.5;0.9;1" dur="10s" repeatCount="indefinite"/>
+      </rect>
+
+      <text class="cap" x="24" y="398">Usuarios únicos por paso, nov 2020 – ene 2021.</text>
+      <text class="cap" x="24" y="418">Muestra pública de Google Merchandise Store.</text>
+    </g>
+  </g>
+</svg>
