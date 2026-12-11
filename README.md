@@ -1,3 +1,49 @@
-MARÍA ALEJANDRA LÓPEZData Analytics · Business Intelligence · Applied Machine Learning · Workflow AutomationBogotá, Colombia (UTC-5) · Modalidad Remota, Híbrida o Presencial01 // SYSTEM OVERVIEW — Perfil TécnicoProfesional en Análisis de Datos y Business Intelligence con 5 años de trayectoria laboral —incluyendo más de 3 años enfocados en analítica de datos, BI y automatización de procesos— con evolución hacia modelado predictivo y Machine Learning aplicado.Mi enfoque conecta el rigor operativo (inventarios, logística y control de gestión) con ingeniería analítica de principio a fin:[ FUENTES DISPERSAS ] ──▶ [ SQL / BIGQUERY / PYTHON ] ──▶ [ ESTADÍSTICA & ML APLICADO ] ──▶ [ POWER BI / TABLEAU / n8n ] ──▶ [ DECISIÓN DE NEGOCIO ]
-  Excel · GA4 · ERP         Limpieza · CTE · ETL           Clasificación · Forecasting        Dashboards · Alertas LLM       KPIs · Ahorro Operativo
-Impacto operativo comprobado: Automatización de flujos y reportes recurrentes logrando ahorros superiores a 10 horas semanales por operación, además de experiencia previa optimizando bases de inventarios (hasta 15% de ahorro en almacenamiento) y gestión documental (-60% en tiempos de búsqueda).02 // FLAGSHIP PROJECTS — Proyectos de Mayor Escala01. Torre de Control Logística · Predicción de Retrasos en E-commerceEnfoque: Ingeniería de datos en BigQuery, validación temporal y clasificación de riesgo operativo.Repositorio: [URL_REPOSITORIO_TORRE_CONTROL] (disponible en github.com/alelopez9411-ux)Problema y Escala: Anticipar entregas tardías en e-commerce para mitigar el impacto en la satisfacción del cliente sobre ~96.000 pedidos reales (Olist).Arquitectura y Metodología:Pipeline ETL en SQL / BigQuery integrando 9 tablas mediante CTE e ingeniería de variables geográficas (distancias entre origen y destino).Entrenamiento de Regresión Logística con controles en Python (pandas, scikit-learn), evaluado bajo validación temporal en 11 ventanas mensuales.Hallazgos Verificables:Retrasos superiores a 3 días multiplican el riesgo de calificaciones de 1–2 estrellas (odds ratio ~27).Priorizar únicamente el 10% de pedidos de mayor riesgo permite detectar 1 de cada 4 retrasos (lift de 2,5x frente a selección aleatoria).02. Marketing Analytics · Embudo, RFM, Experimentación y Reporte Automatizado con IAEnfoque: Analítica digital a gran escala, inferencia estadística y orquestación automatizada sin alucinaciones.Repositorio: [URL_REPOSITORIO_MARKETING_ANALYTICS] (disponible en github.com/alelopez9411-ux)Problema y Escala: Diagnosticar conversión web, concentración de ingresos por cliente y automatizar el reporting semanal de campañas.Arquitectura y Metodología:Embudo de Conversión (GA4 + BigQuery): Análisis sobre 267.116 usuarios (tasa de conversión a compra de 1,65%).Segmentación y Retención (Python): Modelos RFM y análisis de cohortes sobre 5.878 clientes (Online Retail II), midiendo concentración con curva de Lorenz (coeficiente de Gini: 0,74).Inferencia y Visualización: Pruebas estadísticas de campañas (chi-cuadrado con corrección de Holm, regresión logística y curva de ganancia) y tableros ejecutivos en Tableau.Automatización de Reporting: Flujo en n8n + JavaScript + Gemini que genera y envía resúmenes ejecutivos semanales redactados estrictamente sobre cifras precalculadas.03. Análisis Integral del Mercado de Combustibles en BrasilEnfoque: Flujo analítico de extremo a extremo (Excel → Python → SQL → Power BI e interfaz interactiva).Repositorio: github.com/alelopez9411-ux/proyecto-combustibles-brasilProblema y Objetivo: Evaluar la dinámica de precios, variaciones regionales y comportamiento logístico del sector de combustibles para estructurar insumos de análisis comercial y operativo.Arquitectura y Metodología:Estructuración y depuración inicial desde fuentes en Excel, procesamiento y análisis estadístico/predictivo en Python, y modelado relacional con consultas en SQL.Desarrollo de indicadores ejecutivos en Power BI acompañados de componentes interactivos para exploración de variables regionales y logísticas.03 // TECH STACK & ARCHITECTURE — Competencias TécnicasDominioHerramientas y MetodologíasBusiness IntelligencePower BI · DAX · Power Query (M) · Tableau · Excel Avanzado · Modelado en Estrella · Diseño de KPIsProgramación y DatosSQL (BigQuery, CTE, Funciones de Ventana) · Python (pandas, NumPy, matplotlib, statsmodels) · Limpieza y ETLMachine Learning & Estadísticascikit-learn · Regresión Logística · Gradient Boosting · Forecasting (Holt-Winters) · Validación Temporal · Pruebas A/B · RFM & CohortesAutomatización e Integraciónn8n · Power Automate · Macros VBA · JavaScript · Orquestación de reportes con LLM (Gemini)Analítica Digital & CloudGoogle Analytics 4 (GA4) · Google Cloud / BigQuery · Git & GitHub · DBeaver (Formación en AWS Glue, Talend, Erwin y Oracle OCI)04 // CONNECT — Contacto y ColaboraciónDisponible para oportunidades como Data Analyst, BI Analyst o Analista de Datos con enfoque en automatización y analítica avanzada.LinkedIn: linkedin.com/in/maria-alejandra-lopez-datosPortafolio Interactivo: insight-atelier-gallery.lovable.appCorreo: alelopez9411@gmail.comNotas rápidas antes de publicar en GitHubCómo activarlo en tu perfil: En GitHub, crea un repositorio público llamado exactamente igual que tu usuario (alelopez9411-ux), inicialízalo con un archivo README.md y pega el contenido de arriba.Reemplaza los 2 marcadores de enlace: Cambia [URL_REPOSITORIO_TORRE_CONTROL] y [URL_REPOSITORIO_MARKETING_ANALYTICS] por las URLs exactas de esos dos repositorios (el de Combustibles Brasil ya está enlazado directamente).Fija tus repositorios (Pin): En la parte inferior de tu perfil de GitHub, haz clic en "Customize your pins" y fija estos 3 proyectos junto con el repositorio de tu perfil para que sean lo primero que vea cualquier reclutador técnico.
+<div align="center">
+
+<img src="banner.svg" alt="Soy analista de datos" width="100%"/>
+
+**Analista de datos · Bogotá, Colombia · Freelance desde 2023 · Avanzando hacia Machine Learning**
+
+![Python](https://img.shields.io/badge/Python-0B141C?style=for-the-badge&logo=python&logoColor=34D399)
+![SQL](https://img.shields.io/badge/SQL-0B141C?style=for-the-badge&logo=postgresql&logoColor=34D399)
+![BigQuery](https://img.shields.io/badge/BigQuery-0B141C?style=for-the-badge&logo=googlebigquery&logoColor=34D399)
+![Power BI](https://img.shields.io/badge/Power_BI-0B141C?style=for-the-badge&logo=powerbi&logoColor=34D399)
+![Tableau](https://img.shields.io/badge/Tableau-0B141C?style=for-the-badge&logo=tableau&logoColor=34D399)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-0B141C?style=for-the-badge&logo=scikitlearn&logoColor=34D399)
+
+<a href="https://proyecto-combustibles-brasil.streamlit.app"><b>▶ Ver la app en vivo</b></a> ·
+<a href="https://www.linkedin.com/in/maria-alejandra-lopez-datos">LinkedIn</a> ·
+<a href="https://insight-atelier-gallery.lovable.app">Portafolio</a>
+
+</div>
+
+## ▍ Qué hago
+
+Convierto datos en decisiones: análisis en SQL y Python, estadística honesta (asociaciones, no causas; intervalos y correcciones por comparaciones múltiples), modelos predictivos validados y dashboards claros.
+
+## ▍ Habilidades
+
+<img src="skills.svg" alt="Habilidades y flujo de machine learning" width="100%"/>
+
+## ▍ Automatización
+
+<img src="automatizacion.svg" alt="Flujo de automatización de reportes" width="100%"/>
+
+## ▍ Resultados de mis proyectos
+
+<img src="dashboard.svg" alt="Resultados de proyectos" width="100%"/>
+
+## ▍ Proyectos
+
+| Proyecto | Qué resuelve | Herramientas |
+|---|---|---|
+| [**Combustibles en Brasil**](https://github.com/alelopez9411-ux/proyecto-combustibles-brasil) · [app en vivo](https://proyecto-combustibles-brasil.streamlit.app) | Por qué el mismo litro cuesta distinto según el estado: 340.473 precios reales, mapa interactivo, modelo y app | Python · SQL · Streamlit · scikit-learn |
+| [**Torre de control logística**](https://github.com/alelopez9411-ux/torre-control-logistica) | Modelo que prioriza pedidos con riesgo de retraso (validado por ventanas temporales) | BigQuery · Python · scikit-learn |
+| [**Marketing analytics**](https://github.com/alelopez9411-ux/proyecto-marketing-analytics) | Embudo GA4, segmentación RFM, cohortes, estadística de campañas y reporte automatizado | BigQuery · Python · Tableau · n8n |
+| [**Riesgo de crédito y campaña bancaria**](https://github.com/alelopez9411-ux/proyecto-finanzas-riesgo-credito) | Scorecard de riesgo (AUC 0,77) y modelo de respuesta a campaña separado por fecha (AUC 0,65) | Python · scikit-learn · Streamlit |
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B2A29,100:34D399&height=100&section=footer"/>
+
+</div>
