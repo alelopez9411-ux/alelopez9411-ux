@@ -1,73 +1,49 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 540" width="1200" height="540" role="img" aria-label="Habilidades y flujo de machine learning">
-<defs>
-<linearGradient id="gH" x1="0" x2="1"><stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#34D399"/></linearGradient>
-<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-</defs>
-<style>
-.card{fill:#0B141C;stroke:#17323A;stroke-width:1.5}
-.tag{fill:#34D399;font:12px Consolas,'Courier New',monospace;letter-spacing:3px}
-.chip{fill:#10222A;stroke:#1E4D45;stroke-width:1.2}
-.ct{fill:#DDF3EC;font:600 14px 'Segoe UI',Inter,Helvetica,Arial,sans-serif}
-.st{fill:#EAF7F2;font:700 15px 'Segoe UI',Inter,Helvetica,Arial,sans-serif;text-anchor:middle}
-.sd{fill:#8FB3AA;font:12.5px 'Segoe UI',Inter,Helvetica,Arial,sans-serif;text-anchor:middle}
-.nm{fill:#34D399;font:700 13px Consolas,'Courier New',monospace;text-anchor:middle}
-</style>
-<g font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif">
-<rect class="card" x="0.75" y="0.75" width="1198.5" height="238.5" rx="16"/>
-<text class="tag" x="28" y="40">MACHINE LEARNING · MI FLUJO DE TRABAJO</text>
-<line x1="110" y1="115" x2="1090" y2="115" stroke="#1E4D45" stroke-width="3"/>
-<line x1="110" y1="115" x2="1090" y2="115" stroke="url(#gH)" stroke-width="3" pathLength="1" stroke-dasharray="1" filter="url(#glow)"><animate attributeName="stroke-dashoffset" values="1;0;0;1" keyTimes="0;0.5;0.9;1" dur="9s" repeatCount="indefinite"/></line>
-<circle cx="110.0" cy="115" r="20" fill="#0B141C" stroke="#34D399" stroke-width="2"><animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="3s" begin="0.0s" repeatCount="indefinite"/></circle>
-<text class="nm" x="110.0" y="120">1</text>
-<text class="st" x="110.0" y="167">Datos</text>
-<text class="sd" x="110.0" y="187">BigQuery · CSV · Excel</text>
-<circle cx="306.0" cy="115" r="20" fill="#0B141C" stroke="#34D399" stroke-width="2"><animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="3s" begin="0.5s" repeatCount="indefinite"/></circle>
-<text class="nm" x="306.0" y="120">2</text>
-<text class="st" x="306.0" y="167">Limpieza</text>
-<text class="sd" x="306.0" y="187">pandas · duplicados</text>
-<circle cx="502.0" cy="115" r="20" fill="#0B141C" stroke="#34D399" stroke-width="2"><animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="3s" begin="1.0s" repeatCount="indefinite"/></circle>
-<text class="nm" x="502.0" y="120">3</text>
-<text class="st" x="502.0" y="167">Variables</text>
-<text class="sd" x="502.0" y="187">ColumnTransformer</text>
-<circle cx="698.0" cy="115" r="20" fill="#0B141C" stroke="#34D399" stroke-width="2"><animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="3s" begin="1.5s" repeatCount="indefinite"/></circle>
-<text class="nm" x="698.0" y="120">4</text>
-<text class="st" x="698.0" y="167">Modelo</text>
-<text class="sd" x="698.0" y="187">Regresión logística</text>
-<circle cx="894.0" cy="115" r="20" fill="#0B141C" stroke="#34D399" stroke-width="2"><animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="3s" begin="2.0s" repeatCount="indefinite"/></circle>
-<text class="nm" x="894.0" y="120">5</text>
-<text class="st" x="894.0" y="167">Validación</text>
-<text class="sd" x="894.0" y="187">CV estratificada · AUC</text>
-<circle cx="1090.0" cy="115" r="20" fill="#0B141C" stroke="#34D399" stroke-width="2"><animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="3s" begin="2.5s" repeatCount="indefinite"/></circle>
-<text class="nm" x="1090.0" y="120">6</text>
-<text class="st" x="1090.0" y="167">Decisión</text>
-<text class="sd" x="1090.0" y="187">Curva de ganancia</text>
-<circle r="6" fill="#E8FFF6" filter="url(#glow)"><animateMotion dur="9s" repeatCount="indefinite" keyPoints="0;1;1;0" keyTimes="0;0.5;0.9;1" calcMode="linear" path="M110 115 L1090 115"/></circle>
-<text class="sd" x="600" y="222" fill="#7FA39A">Asociaciones, no causas · cada modelo se valida fuera de muestra y se reporta con sus límites.</text>
-<g transform="translate(0.0,262)"><rect class="card" x="0.75" y="0.75" width="374.5" height="266.5" rx="16"/><text class="tag" x="24" y="40">ANÁLISIS Y DATOS</text>
-<g opacity="0"><rect class="chip" x="24" y="66" width="93" height="34" rx="17"/><circle cx="40" cy="83" r="4" fill="#34D399"/><text class="ct" x="52" y="88">Python</text><animate attributeName="opacity" from="0" to="1" begin="0.30s" dur="0.5s" fill="freeze"/></g>
-<g opacity="0"><rect class="chip" x="126.80000000000001" y="66" width="93" height="34" rx="17"/><circle cx="142.8" cy="83" r="4" fill="#34D399"/><text class="ct" x="154.8" y="88">pandas</text><animate attributeName="opacity" from="0" to="1" begin="0.42s" dur="0.5s" fill="freeze"/></g>
-<g opacity="0"><rect class="chip" x="229.60000000000002" y="66" width="84" height="34" rx="17"/><circle cx="245.60000000000002" cy="83" r="4" fill="#34D399"/><text class="ct" x="257.6" y="88">NumPy</text><animate attributeName="opacity" from="0" to="1" begin="0.54s" dur="0.5s" fill="freeze"/></g>
-<g opacity="0"><rect class="chip" x="24" y="114" width="66" height="34" rx="17"/><circle cx="40" cy="131" r="4" fill="#34D399"/><text class="ct" x="52" y="136">SQL</text><animate attributeName="opacity" from="0" to="1" begin="0.66s" dur="0.5s" fill="freeze"/></g>
-<g opacity="0"><rect class="chip" x="100.4" y="114" width="110" height="34" rx="17"/><circle cx="116.4" cy="131" r="4" fill="#34D399"/><text class="ct" x="128.4" y="136">BigQuery</text><animate attributeName="opacity" from="0" to="1" begin="0.78s" dur="0.5s" fill="freeze"/></g>
-<g opacity="0"><rect class="chip" x="220.8" y="114" width="84" height="34" rx="17"/><circle cx="236.8" cy="131" r="4" fill="#34D399"/><text class="ct" x="248.8" y="136">Excel</text><animate attributeName="opacity" from="0" to="1" begin="0.90s" dur="0.5s" fill="freeze"/></g>
-<g opacity="0"><rect class="chip" x="24" y="162" width="66" height="34" rx="17"/><circle cx="40" cy="179" r="4" fill="#34D399"/><text class="ct" x="52" y="184">VBA</text><animate attributeName="opacity" from="0" to="1" begin="1.02s" dur="0.5s" fill="freeze"/></g>
-</g>
-<g transform="translate(412.5,262)"><rect class="card" x="0.75" y="0.75" width="374.5" height="266.5" rx="16"/><text class="tag" x="24" y="40">ESTADÍSTICA Y ML</text>
-<g opacity="0"><rect class="chip" x="24" y="66" width="146" height="34" rx="17"/><circle cx="40" cy="83" r="4" fill="#34D399"/><text class="ct" x="52" y="88">scikit-learn</text><animate attributeName="opacity" from="0" to="1" begin="0.60s" dur="0.5s" fill="freeze"/></g>
-<g opacity="0"><rect class="chip" x="179.60000000000002" y="66" width="137" height="34" rx="17"/><circle cx="195.60000000000002" cy="83" r="4" fill="#34D399"/><text class="ct" x="207.60000000000002" y="88">statsmodels</text><animate attributeName="opacity" from="0" to="1" begin="0.72s" dur="0.5s" fill="freeze"/></g>
-<g opacity="0"><rect class="chip" x="24" y="114" width="84" height="34" rx="17"/><circle cx="40" cy="131" r="4" fill="#34D399"/><text class="ct" x="52" y="136">SciPy</text><animate attributeName="opacity" from="0" to="1" begin="0.84s" dur="0.5s" fill="freeze"/></g>
-<g opacity="0"><rect class="chip" x="118.0" y="114" width="207" height="34" rx="17"/><circle cx="134.0" cy="131" r="4" fill="#34D399"/><text class="ct" x="146.0" y="136">Regresión logística</text><animate attributeName="opacity" from="0" to="1" begin="0.96s" dur="0.5s" fill="freeze"/></g>
-<g opacity="0"><rect class="chip" x="24" y="162" width="128" height="34" rx="17"/><circle cx="40" cy="179" r="4" fill="#34D399"/><text class="ct" x="52" y="184">Prueba A/B</text><animate attributeName="opacity" from="0" to="1" begin="1.08s" dur="0.5s" fill="freeze"/></g>
-<g opacity="0"><rect class="chip" x="162.0" y="162" width="181" height="34" rx="17"/><circle cx="178.0" cy="179" r="4" fill="#34D399"/><text class="ct" x="190.0" y="184">Series de tiempo</text><animate attributeName="opacity" from="0" to="1" begin="1.20s" dur="0.5s" fill="freeze"/></g>
-<g opacity="0"><rect class="chip" x="24" y="210" width="146" height="34" rx="17"/><circle cx="40" cy="227" r="4" fill="#34D399"/><text class="ct" x="52" y="232">Chi-cuadrado</text><animate attributeName="opacity" from="0" to="1" begin="1.32s" dur="0.5s" fill="freeze"/></g>
-</g>
-<g transform="translate(825.0,262)"><rect class="card" x="0.75" y="0.75" width="374.5" height="266.5" rx="16"/><text class="tag" x="24" y="40">BI Y AUTOMATIZACIÓN</text>
-<g opacity="0"><rect class="chip" x="24" y="66" width="110" height="34" rx="17"/><circle cx="40" cy="83" r="4" fill="#34D399"/><text class="ct" x="52" y="88">Power BI</text><animate attributeName="opacity" from="0" to="1" begin="0.90s" dur="0.5s" fill="freeze"/></g>
-<g opacity="0"><rect class="chip" x="144.4" y="66" width="66" height="34" rx="17"/><circle cx="160.4" cy="83" r="4" fill="#34D399"/><text class="ct" x="172.4" y="88">DAX</text><animate attributeName="opacity" from="0" to="1" begin="1.02s" dur="0.5s" fill="freeze"/></g>
-<g opacity="0"><rect class="chip" x="220.8" y="66" width="102" height="34" rx="17"/><circle cx="236.8" cy="83" r="4" fill="#34D399"/><text class="ct" x="248.8" y="88">Tableau</text><animate attributeName="opacity" from="0" to="1" begin="1.14s" dur="0.5s" fill="freeze"/></g>
-<g opacity="0"><rect class="chip" x="24" y="114" width="137" height="34" rx="17"/><circle cx="40" cy="131" r="4" fill="#34D399"/><text class="ct" x="52" y="136">Power Query</text><animate attributeName="opacity" from="0" to="1" begin="1.26s" dur="0.5s" fill="freeze"/></g>
-<g opacity="0"><rect class="chip" x="170.8" y="114" width="66" height="34" rx="17"/><circle cx="186.8" cy="131" r="4" fill="#34D399"/><text class="ct" x="198.8" y="136">GA4</text><animate attributeName="opacity" from="0" to="1" begin="1.38s" dur="0.5s" fill="freeze"/></g>
-<g opacity="0"><rect class="chip" x="24" y="162" width="163" height="34" rx="17"/><circle cx="40" cy="179" r="4" fill="#34D399"/><text class="ct" x="52" y="184">Power Automate</text><animate attributeName="opacity" from="0" to="1" begin="1.50s" dur="0.5s" fill="freeze"/></g>
-<g opacity="0"><rect class="chip" x="197.20000000000002" y="162" width="128" height="34" rx="17"/><circle cx="213.20000000000002" cy="179" r="4" fill="#34D399"/><text class="ct" x="225.20000000000002" y="184">Matplotlib</text><animate attributeName="opacity" from="0" to="1" begin="1.62s" dur="0.5s" fill="freeze"/></g>
-</g>
-</g></svg>
+<div align="center">
+
+<img src="banner.svg" alt="María Alejandra López — Data & BI Telemetry" width="100%"/>
+
+**Analista de Datos & BI · Bogotá, Colombia · SQL, Power BI, Python & Machine Learning**
+
+![Python](https://img.shields.io/badge/Python-16070B?style=for-the-badge&logo=python&logoColor=FBBF24)
+![SQL](https://img.shields.io/badge/SQL-16070B?style=for-the-badge&logo=postgresql&logoColor=FBBF24)
+![BigQuery](https://img.shields.io/badge/BigQuery-16070B?style=for-the-badge&logo=googlebigquery&logoColor=FBBF24)
+![Power BI](https://img.shields.io/badge/Power_BI-16070B?style=for-the-badge&logo=powerbi&logoColor=FBBF24)
+![Tableau](https://img.shields.io/badge/Tableau-16070B?style=for-the-badge&logo=tableau&logoColor=FBBF24)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-16070B?style=for-the-badge&logo=scikitlearn&logoColor=FBBF24)
+
+<a href="https://proyecto-combustibles-brasil.streamlit.app"><b>▶ App y Mapa Interactivo</b></a> ·
+<a href="https://www.linkedin.com/in/maria-alejandra-lopez-datos">LinkedIn</a> ·
+<a href="https://insight-atelier-gallery.lovable.app">Portafolio</a>
+
+</div>
+
+## ▍ Enfoque
+
+Transformo datos en decisiones: análisis en SQL y Python, estadística honesta (asociaciones, no causas; intervalos y correcciones por comparaciones múltiples), modelos predictivos validados, mapas interactivos y dashboards claros.
+
+## ▍ Habilidades
+
+<img src="skills.svg" alt="Habilidades y flujo de machine learning" width="100%"/>
+
+## ▍ Automatización
+
+<img src="automatizacion.svg" alt="Flujo de automatización de reportes" width="100%"/>
+
+## ▍ Resultados de mis proyectos
+
+<img src="dashboard.svg" alt="Resultados de proyectos" width="100%"/>
+
+## ▍ Proyectos
+
+| Proyecto | Qué resuelve y qué aporta | Stack |
+|---|---|---|
+| [**Torre de control logística**](https://github.com/alelopez9411-ux/torre-control-logistica) | Centro de monitoreo y **mapa interactivo (zoom, paneo y exploración por zonas/rutas)** + modelo que prioriza pedidos con riesgo de retraso (validado por ventanas temporales) | `Python` `BigQuery` `Mapa Interactivo` `ML` |
+| [**Combustibles en Brasil**](https://github.com/alelopez9411-ux/proyecto-combustibles-brasil) · [app en vivo](https://proyecto-combustibles-brasil.streamlit.app) | Por qué el mismo litro cuesta distinto según el estado: 340.473 precios reales, mapa interactivo, modelo y app | `Python` `SQL` `Streamlit` `scikit-learn` |
+| [**Marketing analytics**](https://github.com/alelopez9411-ux/proyecto-marketing-analytics) | Embudo GA4, segmentación RFM, cohortes, estadística de campañas y reporte automatizado | `BigQuery` `Python` `Tableau` `n8n` |
+| [**Riesgo de crédito y campaña bancaria**](https://github.com/alelopez9411-ux/proyecto-finanzas-riesgo-credito) | Scorecard de riesgo (AUC 0,77) y modelo de respuesta a campaña separado por fecha (AUC 0,65) | `Python` `scikit-learn` `Streamlit` |
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:16070B,55:4C0519,100:FBBF24&height=100&section=footer"/>
+
+</div>
