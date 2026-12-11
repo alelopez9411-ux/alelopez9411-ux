@@ -2,7 +2,7 @@
 
 <img src="banner.svg" alt="Soy analista de datos" width="100%"/>
 
-**Analista de Datos · Bogotá, Colombia · SQL · Power BI · Python · Machine Learning Aplicado**
+**Analista de datos · Bogotá, Colombia · Freelance desde 2023 · Avanzando hacia Machine Learning**
 
 ![Python](https://img.shields.io/badge/Python-0B141C?style=for-the-badge&logo=python&logoColor=34D399)
 ![SQL](https://img.shields.io/badge/SQL-0B141C?style=for-the-badge&logo=postgresql&logoColor=34D399)
@@ -11,8 +11,7 @@
 ![Tableau](https://img.shields.io/badge/Tableau-0B141C?style=for-the-badge&logo=tableau&logoColor=34D399)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-0B141C?style=for-the-badge&logo=scikitlearn&logoColor=34D399)
 
-<a href="https://proyecto-combustibles-brasil.streamlit.app"><b>▶ App en vivo</b></a> ·
-<a href="https://github.com/alelopez9411-ux/torre-control-logistica">Torre de control</a> ·
+<a href="https://proyecto-combustibles-brasil.streamlit.app"><b>▶ Ver la app en vivo</b></a> ·
 <a href="https://www.linkedin.com/in/maria-alejandra-lopez-datos">LinkedIn</a> ·
 <a href="https://insight-atelier-gallery.lovable.app">Portafolio</a>
 
@@ -38,10 +37,10 @@ Convierto datos en decisiones: análisis en SQL y Python, estadística honesta (
 
 | Proyecto | Qué resuelve | Herramientas |
 |---|---|---|
-| [**Torre de control logística**](https://github.com/alelopez9411-ux/torre-control-logistica) | Monitoreo y mapa interactivo (zoom, paneo y zonas/rutas) + modelo que prioriza pedidos con riesgo de retraso (validado por ventanas temporales) | `BigQuery` · `Python` · `Mapa` · `scikit-learn` |
-| [**Combustibles en Brasil**](https://github.com/alelopez9411-ux/proyecto-combustibles-brasil) · [app en vivo](https://proyecto-combustibles-brasil.streamlit.app) | Por qué el mismo litro cuesta distinto según el estado: 340.473 precios reales, mapa interactivo, modelo y app | `Python` · `SQL` · `Streamlit` · `scikit-learn` |
-| [**Marketing analytics**](https://github.com/alelopez9411-ux/proyecto-marketing-analytics) | Embudo GA4, segmentación RFM, cohortes, estadística de campañas y reporte automatizado | `BigQuery` · `Python` · `Tableau` · `n8n` |
-| [**Riesgo de crédito y campaña bancaria**](https://github.com/alelopez9411-ux/proyecto-finanzas-riesgo-credito) | Scorecard de riesgo (AUC 0,77) y modelo de respuesta a campaña separado por fecha (AUC 0,65) | `Python` · `scikit-learn` · `Streamlit` |
+| [**Combustibles en Brasil**](https://github.com/alelopez9411-ux/proyecto-combustibles-brasil) · [app en vivo](https://proyecto-combustibles-brasil.streamlit.app) | Por qué el mismo litro cuesta distinto según el estado: 340.473 precios reales, mapa interactivo, modelo y app | Python · SQL · Streamlit · scikit-learn |
+| [**Torre de control logística**](https://github.com/alelopez9411-ux/torre-control-logistica) | Modelo que prioriza pedidos con riesgo de retraso (validado por ventanas temporales) | BigQuery · Python · scikit-learn |
+| [**Marketing analytics**](https://github.com/alelopez9411-ux/proyecto-marketing-analytics) | Embudo GA4, segmentación RFM, cohortes, estadística de campañas y reporte automatizado | BigQuery · Python · Tableau · n8n |
+| [**Riesgo de crédito y campaña bancaria**](https://github.com/alelopez9411-ux/proyecto-finanzas-riesgo-credito) | Scorecard de riesgo (AUC 0,77) y modelo de respuesta a campaña separado por fecha (AUC 0,65) | Python · scikit-learn · Streamlit |
 
 <div align="center">
 
