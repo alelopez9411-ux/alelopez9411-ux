@@ -4,12 +4,12 @@
 
 **Analista de Datos & BI · Bogotá, Colombia · SQL, Power BI, Python & Machine Learning**
 
-![Python](https://img.shields.io/badge/Python-090D16?style=for-the-badge&logo=python&logoColor=2DD4BF)
-![SQL](https://img.shields.io/badge/SQL-090D16?style=for-the-badge&logo=postgresql&logoColor=38BDF8)
-![BigQuery](https://img.shields.io/badge/BigQuery-090D16?style=for-the-badge&logo=googlebigquery&logoColor=818CF8)
-![Power BI](https://img.shields.io/badge/Power_BI-090D16?style=for-the-badge&logo=powerbi&logoColor=2DD4BF)
-![Tableau](https://img.shields.io/badge/Tableau-090D16?style=for-the-badge&logo=tableau&logoColor=38BDF8)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-090D16?style=for-the-badge&logo=scikitlearn&logoColor=A78BFA)
+![Python](https://img.shields.io/badge/Python-16070B?style=for-the-badge&logo=python&logoColor=FBBF24)
+![SQL](https://img.shields.io/badge/SQL-16070B?style=for-the-badge&logo=postgresql&logoColor=FBBF24)
+![BigQuery](https://img.shields.io/badge/BigQuery-16070B?style=for-the-badge&logo=googlebigquery&logoColor=FBBF24)
+![Power BI](https://img.shields.io/badge/Power_BI-16070B?style=for-the-badge&logo=powerbi&logoColor=FBBF24)
+![Tableau](https://img.shields.io/badge/Tableau-16070B?style=for-the-badge&logo=tableau&logoColor=FBBF24)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-16070B?style=for-the-badge&logo=scikitlearn&logoColor=FBBF24)
 
 <a href="https://proyecto-combustibles-brasil.streamlit.app"><b>▶ App y Mapa Interactivo</b></a> ·
 <a href="https://www.linkedin.com/in/maria-alejandra-lopez-datos">LinkedIn</a> ·
@@ -44,6 +44,6 @@ Transformo datos en decisiones: análisis en SQL y Python, estadística honesta 
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090D16,55:0F292E,100:2DD4BF&height=100&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:16070B,55:4C0519,100:FBBF24&height=100&section=footer"/>
 
 </div>
