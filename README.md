@@ -1,45 +1,36 @@
 <div align="center">
 
-<img src="banner.svg" alt="María Alejandra López — Analista de Datos y Business Intelligence" width="100%"/>
+<!-- 1. BANNER PRINCIPAL + TERMINAL FUTURISTA CON TYPING SVG -->
+<img src="banner.svg" alt="María Alejandra López — Data & BI Telemetry" width="100%"/>
 
-**Analista de Datos y Business Intelligence · Bogotá, Colombia · SQL, Power BI, Python & ML Aplicado**
+<a href="https://github.com/alelopez9411-ux">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=3200&pause=1000&color=34D399&center=true&vCenter=true&width=780&lines=Data+%26+Business+Intelligence+Analyst+%7C+Bogot%C3%A1%2C+Colombia;SQL+%C2%B7+Power+BI+(DAX)+%C2%B7+Python+%C2%B7+Applied+Machine+Learning;Estad%C3%ADstica+honesta%3A+asociaciones%2C+validaci%C3%B3n+temporal+y+impacto+real;Automatizaci%C3%B3n+End-to-End+con+n8n%2C+Power+Automate+%26+LLM" alt="Typing SVG" />
+</a>
 
-![Python](https://img.shields.io/badge/Python-0B141C?style=for-the-badge&logo=python&logoColor=34D399)
-![SQL](https://img.shields.io/badge/SQL-0B141C?style=for-the-badge&logo=postgresql&logoColor=34D399)
-![BigQuery](https://img.shields.io/badge/BigQuery-0B141C?style=for-the-badge&logo=googlebigquery&logoColor=34D399)
-![Power BI](https://img.shields.io/badge/Power_BI-0B141C?style=for-the-badge&logo=powerbi&logoColor=34D399)
-![Tableau](https://img.shields.io/badge/Tableau-0B141C?style=for-the-badge&logo=tableau&logoColor=34D399)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-0B141C?style=for-the-badge&logo=scikitlearn&logoColor=34D399)
+<br/>
 
-<a href="https://proyecto-combustibles-brasil.streamlit.app"><b>▶ Ver app en vivo (Combustibles Brasil)</b></a> ·
-<a href="https://www.linkedin.com/in/maria-alejandra-lopez-datos">LinkedIn</a> ·
-<a href="https://insight-atelier-gallery.lovable.app">Portafolio</a>
-
-</div>
-
-## ▍ Enfoque de trabajo
-
-Transformo datos operativos y comerciales en decisiones accionables mediante **SQL, Power BI, Tableau y Python**. Aplico **estadística honesta** (distinguiendo asociación de causalidad, con intervalos, validaciones temporales y control de comparaciones múltiples), **automatización de reportes** y **modelos predictivos** orientados al negocio.
-
-## ▍ Flujo y automatización
-
-<img src="automatizacion.svg" alt="Flujo de automatización de reportes" width="100%"/>
-
-## ▍ Proyectos destacados
-
-| Proyecto | Qué resuelve y qué aporta | Stack |
-|---|---|---|
-| [**Combustibles en Brasil**](https://github.com/alelopez9411-ux/proyecto-combustibles-brasil) · [App en vivo](https://proyecto-combustibles-brasil.streamlit.app) | Analiza **340.473 precios reales** para explicar diferencias regionales con mapa interactivo, modelado y app web | `Python` `SQL` `Streamlit` `scikit-learn` |
-| [**Torre de control logística**](https://github.com/alelopez9411-ux/torre-control-logistica) | Prioriza pedidos con riesgo de retraso (**lift 2,5x** en el top 10 % de riesgo; validado en 11 ventanas temporales) | `BigQuery` `Python` `scikit-learn` |
-| [**Marketing analytics**](https://github.com/alelopez9411-ux/proyecto-marketing-analytics) | Embudo GA4 (267.116 usuarios), RFM y cohortes (5.878 clientes, Gini 0,74), estadística de campañas y reporte automático | `BigQuery` `Python` `Tableau` `n8n` |
-| [**Riesgo de crédito y campaña bancaria**](https://github.com/alelopez9411-ux/proyecto-finanzas-riesgo-credito) | Scorecard crediticio (**AUC 0,77**) y respuesta a campaña con corte temporal (**AUC 0,65**) en app interactiva | `Python` `scikit-learn` `Streamlit` |
-
-## ▍ Evidencia visual y resultados
-
-<img src="dashboard.svg" alt="Resultados de proyectos" width="100%"/>
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B2A29,100:34D399&height=90&section=footer"/>
+<!-- BADGES DE ACCESO DIRECTO (ESTÉTICA TELEMETRÍA OSCURA) -->
+<a href="https://proyecto-combustibles-brasil.streamlit.app">
+  <img src="https://img.shields.io/badge/▶_APP_EN_VIVO_·_MAPA_INTERACTIVO-0B141C?style=for-the-badge&logo=streamlit&logoColor=34D399" alt="App en vivo"/>
+</a>
+<a href="https://insight-atelier-gallery.lovable.app">
+  <img src="https://img.shields.io/badge/PORTAFOLIO_VISUAL-0B141C?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" alt="Portafolio"/>
+</a>
+<a href="https://www.linkedin.com/in/maria-alejandra-lopez-datos">
+  <img src="https://img.shields.io/badge/LINKEDIN-0B141C?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn"/>
+</a>
 
 </div>
+
+---
+
+### `01 // SYSTEM_ARCHITECTURE` — Enfoque Analítico y Pipeline
+
+```text
+┌──────────────────────┐    ┌───────────────────────────┐    ┌──────────────────────────┐    ┌─────────────────────────┐
+│   DATA INGESTION     │───▶│   MODELING & STATISTICS   │───▶│  PREDICTIVE & ML LAYER   │───▶│  DECISION & AUTOMATION  │
+├──────────────────────┤    ├───────────────────────────┤    ├──────────────────────────┤    ├─────────────────────────┤
+│ • SQL / BigQuery CTE │    │ • EDA & Limpieza rigurosa │    │ • Regresión Logística    │    │ • Power BI (DAX / Star) │
+│ • GA4 & Logs         │    │ • Cohortes & RFM          │    │ • Gradient Boosting      │    │ • Tableau & Streamlit   │
+│ • APIs & Excel       │    │ • Pruebas A/B & Holm      │    │ • Validación Temporal    │    │ • n8n + LLM Guardrails  │
+└──────────────────────┘    └───────────────────────────┘    └──────────────────────────┘    └─────────────────────────┘
