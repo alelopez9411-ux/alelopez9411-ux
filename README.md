@@ -2,16 +2,18 @@
 
 <img src="banner.svg" alt="María Alejandra López · Analista de datos, BI y Machine Learning" width="100%"/>
 
-**Analista de datos freelance en Bogotá · convierto datos en decisiones**
+<img src="tagline.svg" alt="Convierto datos en decisiones" width="100%"/>
 
-[LinkedIn](https://www.linkedin.com/in/alelopez9411) · [App en vivo: Combustibles en Brasil](https://proyecto-combustibles-brasil.streamlit.app)
+<a href="https://proyecto-combustibles-brasil.streamlit.app"><img src="btn_app.svg" alt="App en vivo: Combustibles en Brasil" height="48"/></a>
+<a href="https://github.com/alelopez9411-ux/proyecto-combustibles-brasil"><img src="btn_repo.svg" alt="Repositorio" height="48"/></a>
+<a href="https://www.linkedin.com/in/alelopez9411"><img src="btn_linkedin.svg" alt="LinkedIn" height="48"/></a>
 
 </div>
 
 ## Proyecto principal
 
 **Combustibles en Brasil: ¿por qué el mismo litro cuesta distinto según dónde estés?**
-340.473 precios de la ANP (ene–jul 2026), mapa interactivo, modelo Ridge (error −19 % frente al promedio por estado) y análisis de diésel vs gasolina. [Ver repositorio](https://github.com/alelopez9411-ux/proyecto-combustibles-brasil) · [Ver app](https://proyecto-combustibles-brasil.streamlit.app)
+340.473 precios de la ANP (ene–jul 2026), mapa interactivo, modelo Ridge (error −19 % frente al promedio por estado) y análisis de diésel vs gasolina.
 
 <img src="dashboard.svg" alt="Resultados de mis proyectos" width="100%"/>
 
@@ -25,11 +27,13 @@
 
 ## Más proyectos
 
-| Proyecto | Qué responde |
-|---|---|
-| [Torre de control](https://github.com/alelopez9411-ux/proyecto-tableau-operaciones) | ¿Qué pedidos se van a retrasar? |
-| [Marketing RFM](https://github.com/alelopez9411-ux) | ¿Qué clientes concentran el ingreso? |
-| [Pronóstico de demanda](https://github.com/alelopez9411-ux/proyecto-pronostico-demanda) | ¿Cuánto se va a vender? |
-| [Prueba A/B](https://github.com/alelopez9411-ux/proyecto-ab-testing) | ¿La variante realmente mejora? |
+<div align="center">
 
-<sub>Asociaciones, no causas: en mis análisis reporto qué se relaciona con qué, y con cuánta muestra.</sub>
+<a href="https://github.com/alelopez9411-ux/proyecto-tableau-operaciones"><img src="card_torre.svg" alt="Torre de control" width="49%"/></a>
+<a href="https://github.com/alelopez9411-ux?tab=repositories"><img src="card_marketing.svg" alt="Marketing RFM" width="49%"/></a>
+<a href="https://github.com/alelopez9411-ux/proyecto-pronostico-demanda"><img src="card_pronostico.svg" alt="Pronóstico de demanda" width="49%"/></a>
+<a href="https://github.com/alelopez9411-ux/proyecto-ab-testing"><img src="card_ab.svg" alt="Prueba A/B" width="49%"/></a>
+
+</div>
+
+<div align="center"><sub>Asociaciones, no causas: reporto qué se relaciona con qué, y con cuánta muestra.</sub></div>
