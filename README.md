@@ -6,7 +6,7 @@
 
 <a href="https://proyecto-combustibles-brasil.streamlit.app"><img src="btn_app.svg" alt="App en vivo: Combustibles en Brasil" height="48"/></a>
 <a href="https://github.com/alelopez9411-ux/proyecto-combustibles-brasil"><img src="btn_repo.svg" alt="Repositorio" height="48"/></a>
-<a href="https://www.linkedin.com/in/alelopez9411"><img src="btn_linkedin.svg" alt="LinkedIn" height="48"/></a>
+<a href="https://www.linkedin.com/in/maria-alejandra-lopez-datos"><img src="btn_linkedin.svg" alt="LinkedIn" height="48"/></a>
 
 </div>
 
@@ -29,8 +29,8 @@
 
 <div align="center">
 
-<a href="https://github.com/alelopez9411-ux/proyecto-tableau-operaciones"><img src="card_torre.svg" alt="Torre de control" width="49%"/></a>
-<a href="https://github.com/alelopez9411-ux?tab=repositories"><img src="card_marketing.svg" alt="Marketing RFM" width="49%"/></a>
+<a href="https://github.com/alelopez9411-ux/torre-control-logistica"><img src="card_torre.svg" alt="Torre de control" width="49%"/></a>
+<a href="https://github.com/alelopez9411-ux/proyecto-marketing-analytics"><img src="card_marketing.svg" alt="Marketing RFM" width="49%"/></a>
 <a href="https://github.com/alelopez9411-ux/proyecto-pronostico-demanda"><img src="card_pronostico.svg" alt="Pronóstico de demanda" width="49%"/></a>
 <a href="https://github.com/alelopez9411-ux/proyecto-ab-testing"><img src="card_ab.svg" alt="Prueba A/B" width="49%"/></a>
 
